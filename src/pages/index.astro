@@ -1,11 +1,41 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Hero from '../components/Hero.astro';
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Window Guys WPG | Expert Window Cleaning">
+    <Hero />
+    
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-extrabold text-gray-900 mb-6">Why We Use Filtered Water & Poles</h2>
+            <p class="max-w-2xl mx-auto text-xl text-gray-500 mb-16 leading-relaxed">
+                Traditional window cleaning leaves soap residue that attracts dirt. We use pure, deionized water. As it dries, it leaves absolutely zero minerals or spots behind.
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-lg transition-shadow text-left">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Spotless Finish</h3>
+                    <p class="text-gray-600 leading-relaxed">Pure water acts like a magnet, pulling dirt from the glass and drying perfectly clear without streaks.</p>
+                </div>
+                <div class="p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-lg transition-shadow text-left">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Safer Service</h3>
+                    <p class="text-gray-600 leading-relaxed">Our carbon-fiber poles reach up to 3 stories high while our technicians stay planted safely on the ground.</p>
+                </div>
+                <div class="p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-lg transition-shadow text-left">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Protects Property</h3>
+                    <p class="text-gray-600 leading-relaxed">No heavy ladders leaning against your siding, denting your gutters, or damaging your landscaping.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 </Layout>

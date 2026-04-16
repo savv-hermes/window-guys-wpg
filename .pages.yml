@@ -1,0 +1,30 @@
+media:
+  input: public/images
+  output: /images
+content:
+  - name: services
+    label: Services
+    type: collection
+    path: src/content/services
+    format: frontmatter-md
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: string
+        required: true
+  - name: settings
+    label: Site Settings
+    type: file
+    path: src/content/settings/general.json
+    format: json
+    fields:
+      - name: siteName
+        label: Site Name
+        type: string
+      - name: phone
+        label: Phone Number
+        type: string
